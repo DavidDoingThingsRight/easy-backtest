@@ -1,0 +1,39 @@
+[tool.poetry]
+name = "easy-backtest"
+version = "0.1.0"
+description = "Backtest framework focusing on ease of use and correctness"
+authors = ["daviddoingthingsright <daviddoingthingsright@gmail.com>"]
+license = "MIT"
+readme = "README.md"
+packages = [{ include = "src" }]
+
+[tool.poetry.dependencies]
+python = "^3.12"
+python-dotenv = ">=1.2.1,<2.0.0"
+shared-python-utils = { git = "https://github.com/DavidDoingThingsRight/shared-python-utils.git", branch = "main"}
+
+
+[tool.poetry.group.dev.dependencies]
+# Code Quality / Linting / Formatting
+pre-commit = "^4.0.1"      # Git hook manager to run checks before commits
+ruff = "^0.12.2"           # Fast linter and formatter
+mypy = "^1.14.0"           # Static type checker for Python
+
+# Testing
+pytest = "^8.3.4"          # Testing framework
+pytest-mock = "^3.14.0"    # Plugin to simplify mocking with pytest
+pytest-cov = "^6.0.0"      # Coverage reporting for pytest
+freezegun = "^1.5.1"       # Time-freezing library for reliable datetime testing
+pytz = "^2025.2"           # Timezone library, used in a test case
+
+# Profiling / Visualization / Analysis
+tuna = "^0.5.11"           # GUI tool to visualize profiling results
+pydeps = "^3.0.0"          # Visualizes Python module dependencies
+
+# Interactive Development / Notebooks
+jupyter = "^1.1.1"         # Jupyter Notebook and lab support for interactive development
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
