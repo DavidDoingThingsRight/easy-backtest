@@ -1,0 +1,19 @@
+Output:
+Test get_k_candles
+Getting 2 candles starting 2025-02-15 (saturday)
+[2025-02-13 09:00:00-05:00: open: 110.0, high: 115.0, low: 95.0, close: 110.0, volume: 1000000, 2025-02-14 09:00:00-05:00: open: 110.0, high: 115.0, low: 95.0, close: 110.0, volume: 1000000]
+Getting 2 candles starting 2025-02-14 (friday)
+[2025-02-13 09:00:00-05:00: open: 110.0, high: 115.0, low: 95.0, close: 110.0, volume: 1000000, 2025-02-14 09:00:00-05:00: open: 110.0, high: 115.0, low: 95.0, close: 110.0, volume: 1000000]
+Getting 3 candles starting 2025-02-13
+[2025-02-11 09:00:00-05:00: open: 100.0, high: 110.0, low: 90.0, close: 105.0, volume: 1000000, 2025-02-12 09:00:00-05:00: open: 110.0, high: 115.0, low: 95.0, close: 110.0, volume: 1000000, 2025-02-13 09:00:00-05:00: open: 110.0, high: 115.0, low: 95.0, close: 110.0, volume: 1000000]
+Getting 3 candles starting 2025-02-12 (but only have two candles)
+None
+Setting date limit to 2025-02-15
+Accessing 2025-02-15 should fail
+Accessing 2025-02-14 should work
+[2025-02-13 09:00:00-05:00: open: 110.0, high: 115.0, low: 95.0, close: 110.0, volume: 1000000, 2025-02-14 09:00:00-05:00: open: 110.0, high: 115.0, low: 95.0, close: 110.0, volume: 1000000]
+Setting date limit to 2025-02-13
+Accessing 2025-02-14 should fail
+Accessing 2025-02-13 should fail
+Accessing 2025-02-12 should work
+[2025-02-11 09:00:00-05:00: open: 100.0, high: 110.0, low: 90.0, close: 105.0, volume: 1000000, 2025-02-12 09:00:00-05:00: open: 110.0, high: 115.0, low: 95.0, close: 110.0, volume: 1000000]

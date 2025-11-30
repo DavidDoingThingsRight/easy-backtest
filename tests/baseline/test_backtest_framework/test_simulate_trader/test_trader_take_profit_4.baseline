@@ -1,0 +1,13 @@
+Output:
+When start_of_candle is true, we are only interested in Open price. Higher high is ignored
+Position:
+symbol='AAPL' position_type=<DPositionType.LONG: 1> price=100.0 timestamp=datetime.datetime(2021, 1, 1, 0, 0, tzinfo=zoneinfo.ZoneInfo(key='America/New_York')) quantity=1.0
+Trades:
+[]
+
+When start_of_candle is true, we are only interested in Open price. Higher Open Price is not ignored
+Position:
+symbol='AAPL' position_type=<DPositionType.NONE: 0> price=0.0 timestamp=datetime.datetime(1999, 1, 1, 0, 0, tzinfo=zoneinfo.ZoneInfo(key='America/New_York')) quantity=0.0
+Trades:
+[Trade(symbol='AAPL', action=<TradeEnum.LONG: 0>, open_price=100.0, open_timestamp=datetime.datetime(2021, 1, 1, 0, 0, tzinfo=zoneinfo.ZoneInfo(key='America/New_York')), close_price=300.0, close_timestamp=datetime.datetime(2021, 1, 3, 0, 0, tzinfo=zoneinfo.ZoneInfo(key='America/New_York')))]
+

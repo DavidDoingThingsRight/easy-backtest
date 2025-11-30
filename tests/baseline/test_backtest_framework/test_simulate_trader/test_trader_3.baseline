@@ -1,0 +1,3 @@
+Output:
+symbol='AAPL' position_type=<DPositionType.NONE: 0> price=0.0 timestamp=datetime.datetime(1999, 1, 1, 0, 0, tzinfo=zoneinfo.ZoneInfo(key='America/New_York')) quantity=0.0
+[]

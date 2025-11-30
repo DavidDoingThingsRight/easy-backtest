@@ -1,0 +1,2 @@
+Output:
+[Trade(symbol='AAPL', action=<TradeEnum.LONG: 0>, open_price=100.0, open_timestamp=datetime.datetime(2021, 1, 1, 0, 0, tzinfo=zoneinfo.ZoneInfo(key='America/New_York')), close_price=90.0, close_timestamp=datetime.datetime(2021, 1, 2, 0, 0, tzinfo=zoneinfo.ZoneInfo(key='America/New_York')))]

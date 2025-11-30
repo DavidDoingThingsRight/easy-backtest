@@ -9,7 +9,9 @@ requires-python = ">=3.12,<4.0"
 dependencies = [
 #    "shared-python-utils @ git+https://github.com/DavidDoingThingsRight/shared-python-utils.git@main",
     "shared-python-utils @ ../shared-python-utils",
-    "python-dotenv>=1.2.1,<2.0.0"
+    "python-dotenv>=1.2.1,<2.0.0",
+    "empyrical-reloaded (>=0.5.12,<0.6.0)",
+    "plotly (>=6.5.0,<7.0.0)"
 ]
 
 [tool.poetry]

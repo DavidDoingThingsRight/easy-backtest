@@ -1,0 +1,8 @@
+Output:
+              Annual Return  Sortino Ratio  Sharpe Ratio  Downside Risk  \
+Buy And Hold       0.000000       0.769100      0.563060       1.035294   
+My Strategy       -0.999955      -6.198617     -5.672705       1.725490   
+
+              Annual Volitility  Max Drawdown  
+Buy And Hold           1.414138     -0.130435  
+My Strategy            1.885459     -0.217391  

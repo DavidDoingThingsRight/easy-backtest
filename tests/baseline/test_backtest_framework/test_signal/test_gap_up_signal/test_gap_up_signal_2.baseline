@@ -1,0 +1,12 @@
+Output:
+Signal activation: SignalActivation.NONE
+Signal activation: SignalActivation.DAY
+Signal value: SignalValue.POSITIVE
+Signal activation: SignalActivation.DAY
+Signal value: SignalValue.POSITIVE
+Signal activation: SignalActivation.DAY
+Signal value: SignalValue.POSITIVE
+Signal activation: SignalActivation.DAY
+Signal value: SignalValue.POSITIVE
+Signal activation: SignalActivation.DAY
+Signal value: SignalValue.POSITIVE

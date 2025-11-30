@@ -1,0 +1,13 @@
+Output:
+Status after closing the long position
+Position:
+symbol='AAPL' position_type=<DPositionType.NONE: 0> price=0.0 timestamp=datetime.datetime(1999, 1, 1, 0, 0, tzinfo=zoneinfo.ZoneInfo(key='America/New_York')) quantity=0.0
+Trades:
+[Trade(symbol='AAPL', action=<TradeEnum.LONG: 0>, open_price=100.0, open_timestamp=datetime.datetime(2021, 1, 1, 0, 0, tzinfo=zoneinfo.ZoneInfo(key='America/New_York')), close_price=110.0, close_timestamp=datetime.datetime(2021, 1, 2, 0, 0, tzinfo=zoneinfo.ZoneInfo(key='America/New_York')))]
+
+Take profit for previous position should not close this new position
+Position:
+symbol='AAPL' position_type=<DPositionType.LONG: 1> price=100.0 timestamp=datetime.datetime(2021, 1, 3, 0, 0, tzinfo=zoneinfo.ZoneInfo(key='America/New_York')) quantity=1.0
+Trades:
+[Trade(symbol='AAPL', action=<TradeEnum.LONG: 0>, open_price=100.0, open_timestamp=datetime.datetime(2021, 1, 1, 0, 0, tzinfo=zoneinfo.ZoneInfo(key='America/New_York')), close_price=110.0, close_timestamp=datetime.datetime(2021, 1, 2, 0, 0, tzinfo=zoneinfo.ZoneInfo(key='America/New_York')))]
+

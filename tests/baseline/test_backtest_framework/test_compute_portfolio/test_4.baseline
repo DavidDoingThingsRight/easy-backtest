@@ -1,0 +1,19 @@
+Output:
+No offset:
+              Annual Return  Sortino Ratio  Sharpe Ratio  Downside Risk  \
+Buy And Hold    2082.135249      27.260647      6.155630       0.467707   
+My Strategy       40.843985            inf     11.224972       0.000000   
+
+              Annual Volitility  Max Drawdown  
+Buy And Hold           2.071275     -0.041667  
+My Strategy            0.510226      0.000000  
+
+Offset = 1:
+              Annual Return  Sortino Ratio  Sharpe Ratio  Downside Risk  \
+Buy And Hold      -0.995311     -15.874508           NaN       0.661438   
+My Strategy        0.000000            NaN           NaN       0.000000   
+
+              Annual Volitility  Max Drawdown  
+Buy And Hold                NaN     -0.041667  
+My Strategy                 NaN      0.000000  
+
