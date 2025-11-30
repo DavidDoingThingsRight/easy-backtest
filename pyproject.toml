@@ -1,17 +1,18 @@
-[tool.poetry]
+[project]
 name = "easy-backtest"
 version = "0.1.0"
 description = "Backtest framework focusing on ease of use and correctness"
-authors = ["daviddoingthingsright <daviddoingthingsright@gmail.com>"]
+authors = [{name = "daviddoingthingsright", email = "daviddoingthingsright@gmail.com"}]
 license = "MIT"
 readme = "README.md"
+requires-python = ">=3.12,<4.0"
+dependencies = [
+    "shared-python-utils @ git+https://github.com/DavidDoingThingsRight/shared-python-utils.git@main",
+    "python-dotenv>=1.2.1,<2.0.0"
+]
+
+[tool.poetry]
 packages = [{ include = "src" }]
-
-[tool.poetry.dependencies]
-python = "^3.12"
-python-dotenv = ">=1.2.1,<2.0.0"
-shared-python-utils = { git = "https://github.com/DavidDoingThingsRight/shared-python-utils.git", branch = "main"}
-
 
 [tool.poetry.group.dev.dependencies]
 # Code Quality / Linting / Formatting
